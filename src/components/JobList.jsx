@@ -31,6 +31,7 @@ function JobList({ jobs, candidate }) {
         uuid: candidate.uuid,
         jobId: jobId,
         candidateId: candidate.candidateId,
+        applicationId: candidate.applicationId,
         repoUrl: repoUrls[jobId],
       });
 
@@ -68,13 +69,13 @@ function JobList({ jobs, candidate }) {
 
             {status[job.id] === "success" && (
               <Alert sx={{ mt: 2 }} severity="success">
-                Application sent successfully!
+                ¡Postulación enviada correctamente!
               </Alert>
             )}
 
             {status[job.id] === "error" && (
               <Alert sx={{ mt: 2 }} severity="error">
-                Error sending application.
+                Error al enviar la postulación.
               </Alert>
             )}
           </CardContent>
